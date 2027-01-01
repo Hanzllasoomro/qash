@@ -1,0 +1,1 @@
+import{R as e,n,t}from"./index-BDrOXb-a.js";function r(){return e(n)}function i(n){return e(t)}export{r as n,i as t};

@@ -1,0 +1,1 @@
+import{t}from"./Landing-B5KgH4Vv.js";import{W as e,k as n,q as r}from"./index-BDrOXb-a.js";import{t as i}from"./_plugin-vue_export-helper-BQS9UPNX.js";var a=i({components:{Landing:t}},[[`render`,function(t,i,a,o,s,c){let l=r(`landing`);return e(),n(l)}]]);export{a as default};
